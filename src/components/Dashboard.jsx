@@ -1,25 +1,5 @@
 
-import {
-  Home,
-  LayoutGrid,
-  Compass,
-  Settings,
-  Plus,
-  Search,
-  Sparkles,
-  Heart,
-  MoreHorizontal,
-  Menu,
-  X,
-  Plane,
-  BriefcaseBusiness,
-  Flower2,
-  GraduationCap,
-  Pencil,
-  Trash2,
-  Check,
-  ArrowLeft,
-} from 'lucide-react'
+import { Home, LayoutGrid,  Compass, Settings, Plus, Search, Sparkles, Heart, MoreHorizontal, Menu, X, Plane, BriefcaseBusiness, Flower2,  GraduationCap, Pencil,  Trash2,  Check,  ArrowLeft,} from 'lucide-react'
 
 import { useEffect, useState } from 'react'
 import BoardEditor from './BoardEditor'
@@ -281,14 +261,15 @@ function Dashboard() {
         }`}
       >
         <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="bg-[#f5d9e5] p-2 rounded-xl">
-              <Sparkles size={21} className="text-[#b66b91]" />
-            </div>
-            <span className="text-2xl font-bold">
-              FutureU<span className="text-[#d78aab]">.</span>
-            </span>
-          </div>
+          
+<div className="flex items-center gap-3">
+  <img
+    src="/futureu-logo.png"
+    alt="FutureU Logo"
+    className="w-16 h-16 object-contain rounded-xl"
+  />
+</div>
+
 
           <button
             onClick={() => setSidebarOpen(false)}
